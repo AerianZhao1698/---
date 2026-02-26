@@ -1,0 +1,260 @@
+{
+    "statusCode": 20000,
+    "message": "成功",
+    "data": {
+        "tripTraces": [
+            {
+                "equipment": {
+                    "initial": "MNBU",
+                    "number": "0000439799"
+                },
+                "cycleNumber": 2,
+                "tripStart": "2024-02-28T17:04:00",
+                "tripEnd": "2024-03-04T06:31:00",
+                "loadEmpty": "L",
+                "waybill": {
+                    "equipment": {
+                        "initial": "MNBU",
+                        "number": "0000439799"
+                    },
+                    "createdDate": "2024-02-28T07:02:22",
+                    "waybillNumber": "946982",
+                    "waybillDate": "2024-02-28T00:00:00",
+                    "billingRoadMarkName": "CSXT",
+                    "waybillSourceCode": "R",
+                    "loadEmptyStatus": "L",
+                    "originMarkName": "CSXT",
+                    "destinationMarkName": "CSXT",
+                    "sendingRoadMark": "CSXT",
+                    "billOfLadingNumber": "62001124963",
+                    "billOfLadingDate": "2024-02-28T06:58:00",
+                    "equipmentWeight": 54000.0,
+                    "tareWeight": 9700.0,
+                    "allowableWeight": 0.0,
+                    "dunnageWeight": 0.0,
+                    "origin": {
+                        "city": "59STREET",
+                        "cityLong": "59TH STREET",
+                        "station": "CHICAGO 59TH ST",
+                        "fsac": "89455",
+                        "splc": 380639000,
+                        "state": "IL",
+                        "timeZone": "CT",
+                        "latitude": 41.789562,
+                        "longitude": -87.679807,
+                        "country": "US"
+                    },
+                    "destination": {
+                        "city": "ELIZABETH",
+                        "cityLong": "ELIZABETHPORT",
+                        "station": "ELIZABETHPORT",
+                        "fsac": "98105",
+                        "splc": 191821000,
+                        "state": "NJ",
+                        "timeZone": "ET",
+                        "latitude": 40.65,
+                        "longitude": -74.18,
+                        "country": "US"
+                    }
+                },
+                "events": [
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-03-04T06:31:00",
+                        "sightingEventCode": 6037,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-03-04T07:15:11",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "E",
+                        "sightingEventCodeText": "MOTOR CARRIER DEPARTURE",
+                        "trainIIAlphaCode": "HADR",
+                        "location": {
+                            "city": "ELIZABETH",
+                            "cityLong": "ELIZABETHPORT",
+                            "station": "ELIZABETHPORT",
+                            "fsac": "98105",
+                            "splc": 191821000,
+                            "state": "NJ",
+                            "timeZone": "ET",
+                            "latitude": 40.65,
+                            "longitude": -74.18,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-03-02T06:18:00",
+                        "sightingEventCode": 6068,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-03-02T06:45:19",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "V",
+                        "sightingEventCodeText": "DERAMPED",
+                        "trainIIAlphaCode": "DRMP",
+                        "location": {
+                            "city": "ELIZABETH",
+                            "cityLong": "ELIZABETHPORT",
+                            "station": "ELIZABETHPORT",
+                            "fsac": "98105",
+                            "splc": 191821000,
+                            "state": "NJ",
+                            "timeZone": "ET",
+                            "latitude": 40.65,
+                            "longitude": -74.18,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-02-29T16:16:00",
+                        "sightingEventCode": 6006,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-02-29T16:25:17",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "A",
+                        "sightingEventCodeText": "INTRANSIT ARRIVAL",
+                        "trainIIAlphaCode": "ARIL",
+                        "location": {
+                            "city": "BUFFALO",
+                            "cityLong": "BUFFALO",
+                            "station": "BUFFALO OHIO STREET",
+                            "fsac": "98345",
+                            "splc": 185400000,
+                            "state": "NY",
+                            "timeZone": "ET",
+                            "latitude": 42.854243,
+                            "longitude": -78.858809,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-02-29T00:32:00",
+                        "sightingEventCode": 6016,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-02-29T02:18:24",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "P",
+                        "sightingEventCodeText": "DEPARTURE",
+                        "trainIIAlphaCode": "DFLC",
+                        "location": {
+                            "city": "59STREET",
+                            "cityLong": "59TH STREET",
+                            "station": "CHICAGO 59TH ST",
+                            "fsac": "89455",
+                            "splc": 380639000,
+                            "state": "IL",
+                            "timeZone": "CT",
+                            "latitude": 41.789562,
+                            "longitude": -87.679807,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-02-28T17:07:00",
+                        "sightingEventCode": 6067,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-02-28T18:45:25",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "U",
+                        "sightingEventCodeText": "RAMPED",
+                        "trainIIAlphaCode": "RAMP",
+                        "location": {
+                            "city": "59STREET",
+                            "cityLong": "59TH STREET",
+                            "station": "CHICAGO 59TH ST",
+                            "fsac": "89455",
+                            "splc": 380639000,
+                            "state": "IL",
+                            "timeZone": "CT",
+                            "latitude": 41.789562,
+                            "longitude": -87.679807,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-02-28T17:04:00",
+                        "sightingEventCode": 4050,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-02-28T18:10:52",
+                        "fromMarkId": "TRUK",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "R",
+                        "sightingEventCodeText": "JUNCTION RECEIVED",
+                        "trainIIAlphaCode": "ICHR",
+                        "location": {
+                            "city": "59STREET",
+                            "cityLong": "59TH STREET",
+                            "station": "CHICAGO 59TH STREET",
+                            "fsac": null,
+                            "splc": 380639000,
+                            "state": "IL",
+                            "timeZone": "CT",
+                            "latitude": null,
+                            "longitude": null,
+                            "country": "US"
+                        }
+                    },
+                    {
+                        "equipment": {
+                            "initial": "MNBU",
+                            "number": "0000439799"
+                        },
+                        "sightingDate": "2024-02-28T17:04:00",
+                        "sightingEventCode": 6036,
+                        "reportingRailroadScac": "CSXT",
+                        "postingDate": "2024-02-28T18:30:26",
+                        "fromMarkId": "CSXT",
+                        "loadEmptyStatus": "L",
+                        "sightingClmCode": "C",
+                        "sightingEventCodeText": "MOTOR CARRIER ARRIVAL",
+                        "trainIIAlphaCode": "HHAR",
+                        "location": {
+                            "city": "59STREET",
+                            "cityLong": "59TH STREET",
+                            "station": "CHICAGO 59TH ST",
+                            "fsac": "89455",
+                            "splc": 380639000,
+                            "state": "IL",
+                            "timeZone": "CT",
+                            "latitude": 41.789562,
+                            "longitude": -87.679807,
+                            "country": "US"
+                        }
+                    }
+                ],
+                "roadEta": null
+            }
+        ],
+        "requestDateTime": "2024-03-16T04:48:13",
+        "equipment": {
+            "initial": "MNBU",
+            "number": "0000439799"
+        }
+    }
+}
